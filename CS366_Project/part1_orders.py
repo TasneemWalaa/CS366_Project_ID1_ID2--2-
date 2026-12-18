@@ -5,11 +5,8 @@ print("=" * 50)
 print("PART 1 - ORDER ANALYTICS")
 print("=" * 50)
 
-# Each order is a tuple: (order_id, customer, district, items, price)
-# so order[0] = id, order[1] = customer, order[2] = district,
-#    order[3] = items, order[4] = price
 
-# ---- a. total revenue and average order price ----
+
 total = 0
 for order in ORDERS:
     total = total + order[4]
